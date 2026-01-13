@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">pertemuan9_topsis</string>
+    <string-array name="kriteria_tipe">
+        <item>Benefit</item>
+        <item>Cost</item>
+    </string-array>
+</resources>
